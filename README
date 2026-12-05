@@ -1,0 +1,69 @@
+# GAM207 – First-Person Arena Shooter
+
+## Project Overview
+
+GAM207 is a first-person arena shooter developed using **Unreal Engine 5** and **Blueprints** as part of my game development coursework.
+
+The project involved developing a functional first-person shooter while designing and building a custom arena environment. I had creative freedom to develop the level layout and determine how players would navigate and interact with the environment, while applying guided development techniques to implement the game's functionality.
+
+This project allowed me to combine technical problem-solving with creative level design and gain hands-on experience working within Unreal Engine 5.
+
+## Technologies Used
+
+- Unreal Engine 5
+- Blueprint Visual Scripting
+- 3D Level Design
+- First-Person Game Development
+
+## Gameplay Features
+
+The project includes several gameplay systems and environmental elements:
+
+- First-person player movement and combat.
+- Weapon functionality.
+- Health pickup items.
+- Scoreboard functionality.
+- Custom-designed arena environment.
+- Elevated platforms and stairways.
+- Enclosed areas, corridors, obstacles, and open combat spaces.
+
+## Level Design
+
+One of the main aspects of this project was designing the playable arena.
+
+Rather than working exclusively with a prebuilt environment, I had the opportunity to create my own level layout. The arena incorporates different sections, elevated platforms, obstacles, and open spaces to create variety throughout the playable environment.
+
+My design focused on providing different areas for player movement and combat while incorporating verticality and environmental obstacles.
+
+This experience helped me better understand how level layout and environmental design influence the overall gameplay experience.
+
+## Development Experience
+
+Throughout this project, I gained practical experience with:
+
+- Using Unreal Engine 5 to develop a playable game.
+- Implementing gameplay functionality through Blueprints.
+- Designing and constructing a custom 3D arena.
+- Incorporating environmental objects and gameplay elements.
+- Connecting gameplay systems with the level environment.
+- Troubleshooting and testing game functionality.
+
+## Screenshots and Gameplay
+
+Screenshots and gameplay footage will be added to showcase the completed project, including the arena layout, first-person gameplay, and development process.
+
+## What I Learned
+
+This project gave me valuable hands-on experience with Unreal Engine 5 and introduced me to the relationship between game functionality and level design.
+
+One of the biggest takeaways was understanding that creating a playable environment involves more than simply placing objects in a scene. The arrangement of structures, obstacles, open spaces, and elevated areas can all influence how players experience and interact with a game.
+
+It also strengthened my ability to learn new development tools, work through technical challenges, and turn a concept into a functional project.
+
+## Repository
+
+This repository contains the Unreal Engine project files for GAM207.
+
+**Engine:** Unreal Engine 5  
+**Project Type:** First-Person Arena Shooter  
+**Development Tools:** Blueprints and Unreal Engine 5
